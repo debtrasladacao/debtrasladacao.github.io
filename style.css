@@ -33,3 +33,4 @@ dialog img{margin-top:12px}
 .portrait img{object-position:center;aspect-ratio:1;object-fit:cover}.photo-gallery{columns:2;column-gap:14px;margin-top:20px}.photo-gallery a{display:block;break-inside:avoid;margin-bottom:14px}.photo-gallery img{width:100%;height:auto;margin:0;filter:contrast(1.04) saturate(1.03);transition:filter .2s}.photo-gallery a:hover img{filter:contrast(1.07) saturate(1.03)}@media(max-width:600px){.photo-gallery{columns:1}}
 /* Mantém as capas alinhadas mesmo quando o título ocupa duas linhas. */
 #project-grid{align-items:start}.project-card{align-self:start}.project-image{width:100%;flex-shrink:0}.project-image img{display:block}
+.project-image.lume-cover{background:#f7f7f7}.project-image.lume-cover img{object-fit:contain;object-position:center}
